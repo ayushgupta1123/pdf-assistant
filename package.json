@@ -1,0 +1,12 @@
+{
+  "name": "chat-with-pdf",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace backend",
+    "build": "npm run build --workspace frontend"
+  }
+}
